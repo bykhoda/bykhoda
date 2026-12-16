@@ -8,7 +8,7 @@ Passionate about building scalable iOS applications, modular architectures, and 
 
 ### 📬 Connect with me
 - 💼 [LinkedIn](https://www.linkedin.com/in/bykhovoy)  
-- ✉️ danilabykhovoy@gmail.com  
+- ✉️ bykhoda@outlook.com  
 - 💬 [Telegram](https://t.me/danilabykhovoy)  
 
 ---
